@@ -57,6 +57,10 @@ Ord om mig [user driven update, store in the dashboard] Button: Ändra
 ### Box/header: Övrigt (more)
 Användarnamn **[cn]** Button: Info
 
+Administratör i Min sida **[From the dashboard]**
+
+Grundprofil i Komin **[From the dashboard]** Button: Ändra
+
 ### Box/header: Personligt (personal)
 Om mig, peronslig bio **[user driven update, store in the dashboard]** Button: Ändra
 
