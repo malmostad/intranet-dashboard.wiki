@@ -54,7 +54,7 @@ Besöksadress **[?]** Button: Info.
 Postadress **[?]** Button: Info.
 
 ### Box/header: Nyckelord (keywords)
-Ord om mig [user driven update, store in the dashboard] Button: Ändra.
+Ord om mig **[user driven update, store in the dashboard]** Button: Ändra.
 
 ### Box/header: Övrigt (more)
 Användarnamn **[cn]** Button: Info.
@@ -77,8 +77,8 @@ Privat Skype **[user driven update, store in the dashboard]** Button: Ändra. _F
 Privat hemsida **[user driven update, store in the dashboard]** Button: Ändra. _Field value linked, goes to private home page._
 
 ### Box/header: Kominaktiviteter (my activities in Komin)
-5 latest news posts [autogenerate based on cn].
+5 latest news posts **[autogenerate based on cn]**.
 
-5 latest blog posts [autogenerate based on cn].
+5 latest blog posts **[autogenerate based on cn]**.
 
-5 latest comments [autogenerate based on cn].
+5 latest comments **[autogenerate based on cn]**.
