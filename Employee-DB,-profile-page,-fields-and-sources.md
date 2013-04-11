@@ -51,7 +51,7 @@ Besöksadress [?]
 Postadress [?]
 
 ### Box/header: Nyckelord (keywords)
-Ord om mig [user driven update, store in the dashboard]
+`table``tr``td`Ord om mig`/td` `td`[user driven update, store in the dashboard]`/td``/tr``/table`
 
 ### Box/header: Övrigt (more)
 Användarnamn [cn]
