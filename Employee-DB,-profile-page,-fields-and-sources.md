@@ -21,6 +21,8 @@ Min status **[from the dashboard, also possible to update on the profile page]**
 
 Yrkesbio **[user driven update, store in the dashboard]** Button: Ändra
 
+Image **[user driven update, store in the dashboard]** Button: Ändra
+
 ## Below
 ### Box/header: Kontakt (contact)
 epost **[mail]** Button: Info
