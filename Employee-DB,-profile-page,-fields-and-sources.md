@@ -6,68 +6,68 @@ This is a compilation of the fields in City of Malmös new employee DB version 1
 
 Namn [givenname][sn]
 
-”Visitkortstitel” [user driven update, store in the dashboard]
+”Visitkortstitel” [user driven update, store in the dashboard] Button: Ändra
 
-HR-titel [title]
+HR-titel [title] Button: Info
 
-Enhet/arbetsplats [department]
+Enhet/arbetsplats [department] Button: Info
 
-Avdelning [?]
+Avdelning [?] Button: Info
 
-Förvaltning [company]
+Förvaltning [company] Button: Info
 
 Min status [from the dashboard, also possible to update on the profile page]
 
-Yrkesbio [user driven update, store in the dashboard]
+Yrkesbio [user driven update, store in the dashboard] Button: Ändra
 
 ## Below
 ### Box/header: Kontakt (contact)
-epost [mail]
+epost [mail] Button: Info
 
-Fast telefon [telephonenumber]
+Fast telefon [telephonenumber] Button: Info
 
-Mobil [mobile]
+Mobil [mobile] Button: Info
 
-Jobb-Twitter [user driven update, store in the dashboard]
+Jobb-Twitter [user driven update, store in the dashboard] Button: Ändra
 
-Jobb-Skype [user driven update, store in the dashboard]
+Jobb-Skype [user driven update, store in the dashboard] Button: Ändra
 
 ### Box/header: Organisation (organization)
-HR-titel [title]
+HR-titel [title] Button: Info
 
-Enhet/arbetsplats [department]
+Enhet/arbetsplats [department] Button: Info
 
-Avdelning [?]
+Avdelning [?] Button: Info
 
-Förvaltning [company]
+Förvaltning [company] Button: Info
 
-Rapporterar till [manager]
+Rapporterar till [manager] Button: Info
 
-Är linjechef till/ansvarar för [directreports]
+Är linjechef till/ansvarar för [directreports] Button: Info
 
 ### Box/header: Adress (address)
-Besöksadress [?]
+Besöksadress [?] Button: Info
 
-Postadress [?]
+Postadress [?] Button: Info
 
 ### Box/header: Nyckelord (keywords)
-`table``tr``td`Ord om mig`/td` `td`[user driven update, store in the dashboard]`/td``/tr``/table`
+Ord om mig [user driven update, store in the dashboard] Button: Ändra
 
 ### Box/header: Övrigt (more)
-Användarnamn [cn]
+Användarnamn [cn] Button: Info
 
 ### Box/header: Personligt (personal)
-Om mig, peronslig bio [user driven update, store in the dashboard]
+Om mig, peronslig bio [user driven update, store in the dashboard] Button: Ändra
 
-Intressen [user driven update, store in the dashboard]
+Intressen [user driven update, store in the dashboard] Button: Ändra
 
-Språk [user driven update, store in the dashboard]
+Språk [user driven update, store in the dashboard] Button: Ändra
 
-Privat Twitter [user driven update, store in the dashboard]
+Privat Twitter [user driven update, store in the dashboard] Button: Ändra
 
-Privat Skype [user driven update, store in the dashboard]
+Privat Skype [user driven update, store in the dashboard] Button: Ändra
 
-Privat hemsida [user driven update, store in the dashboard]
+Privat hemsida [user driven update, store in the dashboard] Button: Ändra
 
 ### Box/header: Kominaktiviteter (my activities in Komin)
 5 senaste nyheterna av mig [autogenerate based on cn]
