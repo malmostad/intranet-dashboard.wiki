@@ -4,68 +4,68 @@ This is a compilation of the fields in City of Malmös new employee DB version 1
 ## Top of the page
 ### Sammanfattning (at a glance)
 
-Namn [givenname][sn]
+Namn **[givenname][sn]** Button: Info
 
-”Visitkortstitel” [user driven update, store in the dashboard] Button: Ändra
+”Visitkortstitel” **[user driven update, store in the dashboard]** Button: Ändra
 
-HR-titel [title] Button: Info
+HR-titel **[title]** Button: Info
 
-Enhet/arbetsplats [department] Button: Info
+Enhet/arbetsplats **[department]** Button: Info
 
-Avdelning [?] Button: Info
+Avdelning **[?]** Button: Info
 
-Förvaltning [company] Button: Info
+Förvaltning **[company]** Button: Info
 
-Min status [from the dashboard, also possible to update on the profile page]
+Min status **[from the dashboard, also possible to update on the profile page]**
 
-Yrkesbio [user driven update, store in the dashboard] Button: Ändra
+Yrkesbio **[user driven update, store in the dashboard]** Button: Ändra
 
 ## Below
 ### Box/header: Kontakt (contact)
-epost [mail] Button: Info
+epost **[mail]** Button: Info
 
-Fast telefon [telephonenumber] Button: Info
+Fast telefon **[telephonenumber]** Button: Info
 
-Mobil [mobile] Button: Info
+Mobil **[mobile]** Button: Info
 
-Jobb-Twitter [user driven update, store in the dashboard] Button: Ändra
+Jobb-Twitter **[user driven update, store in the dashboard]** Button: Ändra
 
-Jobb-Skype [user driven update, store in the dashboard] Button: Ändra
+Jobb-Skype **[user driven update, store in the dashboard]** Button: Ändra
 
 ### Box/header: Organisation (organization)
 HR-titel [title] Button: Info
 
-Enhet/arbetsplats [department] Button: Info
+Enhet/arbetsplats **[department]** Button: Info
 
-Avdelning [?] Button: Info
+Avdelning **[?]** Button: Info
 
-Förvaltning [company] Button: Info
+Förvaltning **[company]** Button: Info
 
-Rapporterar till [manager] Button: Info
+Rapporterar till **[manager]** Button: Info
 
-Är linjechef till/ansvarar för [directreports] Button: Info
+Är linjechef till/ansvarar för **[directreports]** Button: Info
 
 ### Box/header: Adress (address)
-Besöksadress [?] Button: Info
+Besöksadress **[?]** Button: Info
 
-Postadress [?] Button: Info
+Postadress **[?]** Button: Info
 
 ### Box/header: Nyckelord (keywords)
 Ord om mig [user driven update, store in the dashboard] Button: Ändra
 
 ### Box/header: Övrigt (more)
-Användarnamn [cn] Button: Info
+Användarnamn **[cn]** Button: Info
 
 ### Box/header: Personligt (personal)
-Om mig, peronslig bio [user driven update, store in the dashboard] Button: Ändra
+Om mig, peronslig bio **[user driven update, store in the dashboard]** Button: Ändra
 
-Intressen [user driven update, store in the dashboard] Button: Ändra
+Intressen **[user driven update, store in the dashboard]** Button: Ändra
 
-Språk [user driven update, store in the dashboard] Button: Ändra
+Språk **[user driven update, store in the dashboard]** Button: Ändra
 
-Privat Twitter [user driven update, store in the dashboard] Button: Ändra
+Privat Twitter **[user driven update, store in the dashboard]** Button: Ändra
 
-Privat Skype [user driven update, store in the dashboard] Button: Ändra
+Privat Skype **[user driven update, store in the dashboard]** Button: Ändra
 
 Privat hemsida [user driven update, store in the dashboard] Button: Ändra
 
