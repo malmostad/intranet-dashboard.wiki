@@ -13,7 +13,7 @@ HR-titel **[title]** Button: Info
 
 Enhet/arbetsplats **[department]** Button: Info
 
-Avdelning **[?]** Button: Info
+Avdelning **[? Q sent to David Ravenna]** Button: Info
 
 Förvaltning **[company]** Button: Info
 
@@ -38,7 +38,7 @@ HR-titel [title] Button: Info
 
 Enhet/arbetsplats **[department]** Button: Info
 
-Avdelning **[?]** Button: Info
+Avdelning **[? Q sent to David Ravenna]** Button: Info
 
 Förvaltning **[company]** Button: Info
 
