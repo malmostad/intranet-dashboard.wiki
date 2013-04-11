@@ -1,6 +1,6 @@
 This is a compilation of the fields in City of Malmös new employee DB version 1.0.
 
-N.B. Every button triggers a different change routine and should have different content (info, function).
+N.B. Every button triggers a different change routine and should have different content (info, function). Initially, every field from the AD has an info button with a text explanation. Example of an explanation: "The data in this field comes from the core AD in City of Malmö. Owner of the data is the HR system. You cannot edit this field at the moment."
 
 ## Top of the page
 ### Sammanfattning (at a glance)
