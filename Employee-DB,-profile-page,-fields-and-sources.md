@@ -70,8 +70,8 @@ Privat Skype **[user driven update, store in the dashboard]** Button: Ändra
 Privat hemsida [user driven update, store in the dashboard] Button: Ändra
 
 ### Box/header: Kominaktiviteter (my activities in Komin)
-5 senaste nyheterna av mig [autogenerate based on cn]
+5 latest news posts [autogenerate based on cn]
 
-5 senaste blogginläggen av mig [autogenerate based on cn]
+5 latest blog posts [autogenerate based on cn]
 
-5 senaste kommentarerna av mig [autogenerate based on cn]
+5 latest comments [autogenerate based on cn]
