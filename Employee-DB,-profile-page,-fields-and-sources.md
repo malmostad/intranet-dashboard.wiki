@@ -11,11 +11,11 @@ Namn **[givenname][sn]** Button: Info.
 
 HR-titel **[title]** Button: Info.
 
-Enhet/arbetsplats **[department]** Button: Info. _Field value linked, goes to auto-generated "Enhet/arbetsplats" page w employee listing_
+Enhet/arbetsplats **[department]** Button: Info. _Field value linked, goes to auto-generated "Enhet/arbetsplats" page w employee listing._
 
-Avdelning **[? Q sent to David Ravenna]** Button: Info. _Field value linked, goes to auto-generated "Avdelning" page w employee listing_
+Avdelning **[? Q sent to David Ravenna]** Button: Info. _Field value linked, goes to auto-generated "Avdelning" page w employee listing._
 
-Förvaltning **[company]** Button: Info. _Field value linked, goes to auto-generated "Förvaltning" page w employee listing_
+Förvaltning **[company]** Button: Info. _Field value linked, goes to auto-generated "Förvaltning" page w employee listing._
 
 Min status **[from the dashboard, also possible to update on the profile page]**
 
@@ -25,7 +25,7 @@ Image **[user driven update, store in the dashboard]** Button: Ändra.
 
 ## Below
 ### Box/header: Kontakt (contact)
-epost **[mail]** Button: Info. _Field value linked, opens e-mail client_
+Epost **[mail]** Button: Info. _Field value linked, opens e-mail client._
 
 Fast telefon **[telephonenumber]** Button: Info.
 
@@ -38,15 +38,15 @@ Jobb-Skype **[user driven update, store in the dashboard]** Button: Ändra.
 ### Box/header: Organisation (organization)
 HR-titel [title] Button: Info.
 
-Enhet/arbetsplats **[department]** Button: Info. _Field value linked, goes to auto-generated "Enhet/arbetsplats" page w employee listing_
+Enhet/arbetsplats **[department]** Button: Info. _Field value linked, goes to auto-generated "Enhet/arbetsplats" page w employee listing._
 
-Avdelning **[? Q sent to David Ravenna]** Button: Info. _Field value linked, goes to auto-generated "Avdelning" page w employee listing_
+Avdelning **[? Q sent to David Ravenna]** Button: Info. _Field value linked, goes to auto-generated "Avdelning" page w employee listing._
 
-Förvaltning **[company]** Button: Info. _Field value linked, goes to auto-generated "Förvaltning" page w employee listing_
+Förvaltning **[company]** Button: Info. _Field value linked, goes to auto-generated "Förvaltning" page w employee listing._
 
-Rapporterar till **[manager]** Button: Info. _Field value linked, goes to the manager_
+Rapporterar till **[manager]** Button: Info. _Field value linked, goes to the manager._
 
-Är linjechef till/ansvarar för **[directreports]** Button: Info. _Field values linked, goes to the employees_
+Är linjechef till/ansvarar för **[directreports]** Button: Info. _Field values linked, goes to the employees._
 
 ### Box/header: Adress (address)
 Besöksadress **[?]** Button: Info.
@@ -59,26 +59,26 @@ Ord om mig [user driven update, store in the dashboard] Button: Ändra.
 ### Box/header: Övrigt (more)
 Användarnamn **[cn]** Button: Info.
 
-Administratör i Min sida **[From the dashboard]**
+Administratör i Min sida **[From the dashboard]**.
 
 Grundprofil i Komin **[From the dashboard]** Button: Ändra.
 
 ### Box/header: Personligt (personal)
-Om mig, peronslig bio **[user driven update, store in the dashboard]** Button: Ändra.
+Om mig, personlig bio **[user driven update, store in the dashboard]** Button: Ändra.
 
 Intressen **[user driven update, store in the dashboard]** Button: Ändra.
 
 Språk **[user driven update, store in the dashboard]** Button: Ändra.
 
-Privat Twitter **[user driven update, store in the dashboard]** Button: Ändra. _Field value linked, goes to Twitter page_
+Privat Twitter **[user driven update, store in the dashboard]** Button: Ändra. _Field value linked, goes to Twitter page._
 
-Privat Skype **[user driven update, store in the dashboard]** Button: Ändra. _Field value linked, opens Skype if possible_
+Privat Skype **[user driven update, store in the dashboard]** Button: Ändra. _Field value linked, opens Skype if possible._
 
-Privat hemsida [user driven update, store in the dashboard] Button: Ändra. _Field value linked, goes to private home page_
+Privat hemsida **[user driven update, store in the dashboard]** Button: Ändra. _Field value linked, goes to private home page._
 
 ### Box/header: Kominaktiviteter (my activities in Komin)
-5 latest news posts [autogenerate based on cn]
+5 latest news posts [autogenerate based on cn].
 
-5 latest blog posts [autogenerate based on cn]
+5 latest blog posts [autogenerate based on cn].
 
-5 latest comments [autogenerate based on cn]
+5 latest comments [autogenerate based on cn].
