@@ -1,6 +1,6 @@
 This is a compilation of the fields in City of Malmös new employee DB version 1.0.
 
-N.B. Every button trigges a different change routine and should have different content (info, function).
+N.B. Every button triggers a different change routine and should have different content (info, function).
 
 ## Top of the page
 ### Sammanfattning (at a glance)
