@@ -19,7 +19,7 @@ thumb_quadrat  | 60x60#
 tiny_quadrat   | 46x46#
 mini_quadrat   | 32x32#
 
-The formats above are expressed with ImageMagick notation. Some of the formatshave dynamic width or height adapted from the original formats.
+The formats above are expressed with ImageMagick notation. Some of the formats have a dynamic width or height based on the original formats.
 
 It’s allowed to scale down the images in HTML code if you need an intermediate size and for RWD rescaling. Do not scale up.
 
