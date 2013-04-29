@@ -1,1 +1,1 @@
-Welcome to the intranet-dashboard wiki!
+Access the wiki pages under the [Pages](wiki/_pages) tab above.
