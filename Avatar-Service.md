@@ -24,4 +24,4 @@ The formats above are expressed with ImageMagick notation. Some of the formats h
 It’s allowed to scale down the images in HTML code if you need an intermediate size and for RWD rescaling. Do not scale up.
 
 Example of an avatar URL:
-`http://<server_address/avatars/jesbyl/small_quadrat.jpg`
+`http://<server_address>/avatars/jesbyl/small_quadrat.jpg`
