@@ -4,7 +4,7 @@ Profile images in the dashboard can be accessed from other applications using th
 
 `username` must match the username in the employee directory, e.g. `jesbyl`.
 
-`format` is a predefined image format. The following pre-composed formats are available:
+`format` is a predefined image format (size). The following formats are available:
 
 Name           | Format
 ---------------|----------
