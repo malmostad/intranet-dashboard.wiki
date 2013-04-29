@@ -1,6 +1,6 @@
 Profile images in the dashboard can be accessed from other applications using the following URL format:
 
-`https://<servername>/avatars/<username>/<format>.jpg`
+`https://<server_address>/avatars/<username>/<format>.jpg`
 
 `username` must match the username in the employee directory, e.g. `jesbyl`.
 
@@ -24,4 +24,4 @@ The formats above are expressed with ImageMagick notation. Some of the formats h
 It’s allowed to scale down the images in HTML code if you need an intermediate size and for RWD rescaling. Do not scale up.
 
 Example of an avatar URL:
-`http://<server_address>/avatars/jesbyl/small_quadrat.jpg`
+`https://<server_address>/avatars/jesbyl/small_quadrat.jpg`
