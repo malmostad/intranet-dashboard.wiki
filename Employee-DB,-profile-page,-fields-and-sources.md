@@ -76,7 +76,7 @@ Privat Skype **[user driven update, store in the dashboard]** Button: Ändra. _F
 
 Privat hemsida **[user driven update, store in the dashboard]** Button: Ändra. _Field value linked, goes to private home page._
 
-### Box/header: Kominaktiviteter (my activities in Komin)
+### Box/header: Kominaktiviteter (my activities in Komin) (Not in Employee DB 1.0)
 5 latest news posts **[autogenerate based on cn]**.
 
 5 latest blog posts **[autogenerate based on cn]**.
