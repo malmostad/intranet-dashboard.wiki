@@ -49,9 +49,9 @@ Rapporterar till **[manager]** Button: Info. _Field value linked, goes to the ma
 Är linjechef till/ansvarar för **[directreports]** Button: Info. _Field values linked, goes to the employees._
 
 ### Box/header: Adress (address)
-Besöksadress **[?]** Button: Info.
+Besöksadress **[Several fields, David Ravenna will check]** Button: Info.
 
-Postadress **[?]** Button: Info.
+Postadress **[Several fields, David Ravenna will check]** Button: Info.
 
 ### Box/header: Nyckelord (keywords)
 Ord om mig **[user driven update, store in the dashboard]** Button: Ändra.
