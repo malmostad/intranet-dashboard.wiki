@@ -11,7 +11,7 @@ Namn **[givenname][sn]** Button: Info.
 
 HR-titel **[title]** Button: Info.
 
-Enhet/arbetsplats **[~department~]** Button: Info. _Field value linked, goes to auto-generated "Enhet/arbetsplats" page w employee listing._
+Enhet/arbetsplats **<del>department</del>]** Button: Info. _Field value linked, goes to auto-generated "Enhet/arbetsplats" page w employee listing._
 
 Avdelning **[department]** Button: Info. _Field value linked, goes to auto-generated "Avdelning" page w employee listing._
 
