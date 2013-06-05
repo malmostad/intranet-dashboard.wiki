@@ -1,1 +1,3 @@
 **Lable**: Namn (name). **Button**: Info. **Info when click**: "Ditt namn kan du ändra genom att kontakta din egen förvaltnings lokala HR-funktion. Det vanligaste är att du vill ändra för att ditt namn är felstavat eller för att du byter efternamn. // Kontaktuppgift till din lokala HR-finktion hittar du på Komin > Min förvaltning > Vår organisation."
+
+**Lable**: HR-title (HR title). **Button**: Info. **Info when click**: "Din HR-titel är den titel du fick med när du anställdes i Malmö stad. Ändring av HR-titeln kan endast göras när du byter tjänst. Om du upplever att du är anställd med fel titel, diskutera med din linjechef."
