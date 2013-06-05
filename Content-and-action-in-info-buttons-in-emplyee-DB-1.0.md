@@ -1,0 +1,1 @@
+Lable: Namn (name). Button: Info. Info when click: "Ditt namn kan du ändra genom att kontakta din egen förvaltnings lokala HR-funktion. Det vanligaste är att du vill ändra för att ditt namn är felstavat eller för att du byter efternamn. // Kontaktuppgift till din lokala HR-finktion hittar du på Komin > Min förvaltning > Vår organisation."
