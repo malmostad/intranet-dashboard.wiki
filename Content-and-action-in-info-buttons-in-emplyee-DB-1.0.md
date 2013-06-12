@@ -4,7 +4,7 @@
 
 **Lable**: Språkkunskaper. **Legend**: "Om du vill kan du ange vilka språk du kan. Detta kan hjälpa till internt i organisationen när en kollega letar efter en viss kompetens till ett projekt/en aktivitet."
 
-**Lable**: Kunskapsområden. **Legend**: "Skriv in ord som beskriver saker du kan, har ansvar för och sådant som du ska förknippas med i Malmö stad."
+**Lable**: Kunskapsområden. **Legend**: "Skriv in ord som beskriver saker du kan, har ansvar för och sådant som du ska förknippas med i Malmö stad. När en kollega söker efter ett ord du angett får de träff på dig."
 
 **Lable**: Om mig, personlig bio. **Legend**: "Om du vill kan du skriva en personlig presentation om dig. OBSERVERA: yrkespresentationen om dig (vad du arbetar med i Malmö stad, vad du ansvarar för) skriver du in i fältet OM mig högre upp på sidan, INTE här."
 
