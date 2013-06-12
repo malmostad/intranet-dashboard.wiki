@@ -1,3 +1,5 @@
+(**Button** = Hitten behind a link/button. **Legend** = Visible directly in edit mode.)
+
 **Lable**: Privat hemsida. **Legend**: "Om du vill kan du ange vilken privat hemsida du har."
 
 **Lable**: Twitter. **Legend**: "Om du vill kan du ange vilken Twitteradress du har."
