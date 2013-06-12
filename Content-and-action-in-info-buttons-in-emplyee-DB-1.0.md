@@ -1,5 +1,11 @@
 (**Button** = Hidden behind a link/button. **Legend** = Visible directly in edit mode.)
 
+**Lable** Avdelning. **Legend**: "Avdelningstillhörighet är under utveckling och kommer efter sommaren."
+
+**Lable** Skype. **Legend**:  "Om du vill kan du ange vilken Skypeadress du har."
+
+**Lable**: Fast telefon. **Button**: Info. **Info on click**: "Ditt fasta telefonnummer finns lagrat i Malmö stads centrala databas över alla anställda. Kontaktboken visar vilket nummer som är knutet till dig. Om det visas fel telefonnummer beställer du en ändring i IT-kompassen: http://marval.malmo.se/MSMSelfService/Itservice/telefoni-forandring.aspx. Om du behöver hjälp, kontakta ITS, 040-342727."
+
 **Lable**: Privat hemsida. **Legend**: "Om du vill kan du ange vilken privat hemsida du har."
 
 **Lable**: Twitter. **Legend**: "Om du vill kan du ange vilken Twitteradress du har."
@@ -13,8 +19,6 @@
 **Lable**: Epost. **Button**: Info. **Info on click**: "Din epostadress finns lagrad i Malmö stads centrala databas över alla anställda. Kontaktboken visar vilken epostadress som är knuten till dig. Om det visas fel epostadress, kontakta ITS, 040-342727."
 
 **Lable**: Mobiltelefon. **Button**: Info. **Info on click**: "Ditt mobilnummer finns lagrat i Malmö stads centrala databas över alla anställda. Kontaktboken visar vilket nummer som är knutet till dig. Om det visas fel telefonnummer beställer du en ändring i IT-kompassen: http://marval.malmo.se/MSMSelfService/Itservice/telefoni-forandring.aspx. Om du behöver hjälp, kontakta ITS, 040-342727."
-
-**Lable**: Fast telefon. **Button**: Info. **Info on click**: "Ditt fasta telefonnummer finns lagrat i Malmö stads centrala databas över alla anställda. Kontaktboken visar vilket nummer som är knutet till dig. Om det visas fel telefonnummer beställer du en ändring i IT-kompassen: http://marval.malmo.se/MSMSelfService/Itservice/telefoni-forandring.aspx. Om du behöver hjälp, kontakta ITS, 040-342727."
 
 **Lable**: Grundprofil i Komin. **Legend**: "Här väljer du vilken/vilka förvaltningar/arbetsfält du vill se i Kominflikarna Min förvaltning, Mitt arbetsfält högst upp i Komin."
 
