@@ -1,3 +1,5 @@
+**Lable**: Grundprofil i Komin. **Legend**: Här väljer du vilken/vilka förvaltningar/arbetsfält du vill se i Kominflikarna Min förvaltning, Mitt arbetsfält högst upp i Komin.
+
 **Lable**: Statusmeddelande. **Legend**: Skriv vad du arbetar med just nu. Kollegor som följer dig kan då se detta. Din status visas och kan också uppdateras direkt på "Min sida".
 
 **Lable**: Om mig. **Legend**: Skriv en kort beskrivning av vad du arbetar med i Malmö stad, vad du ansvarar för. OBSERVERA: personligt om dig (exempelvis "två barn, gillar att resa") skriver du in i fältet Personlig bio längre ned på sidan, INTE här.
