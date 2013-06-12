@@ -1,4 +1,14 @@
-**Lable**: Om mig. **Legend**: "Om du vill kan du skriva en personlig presentation om dig. OBSERVERA: yrkespresentationen om dig (vad du arbetar med i Malmö stad, vad du ansvarar för) skriver du in i fältet OM mig högre upp på sidan, INTE här."
+**Lable**: Privat hemsida. **Legend**: "Om du vill kan du ange vilken privat hemsida du har."
+
+**Lable**: Twitter. **Legend**: "Om du vill kan du ange vilken Twitteradress du har."
+
+**Lable**: Språkkunskaper. **Legend**: "Om du vill kan du ange vilka språk du kan. Detta kan hjälpa till internt i organisationen när en kollega letar efter en viss kompetens till ett projekt/en aktivitet."
+
+**Lable**: Kunskapsområden. **Legend**: "Skriv in ord som beskriver saker du kan, har ansvar för och sådant som du ska förknippas med i Malmö stad."
+
+**Lable**: Om mig, personlig bio. **Legend**: "Om du vill kan du skriva en personlig presentation om dig. OBSERVERA: yrkespresentationen om dig (vad du arbetar med i Malmö stad, vad du ansvarar för) skriver du in i fältet OM mig högre upp på sidan, INTE här."
+
+**Lable**: Epost. **Button**: Info. **Info on click**: "Din epostadress finns lagrad i Malmö stads centrala databas över alla anställda. Kontaktboken visar vilken epostadress som är knuten till dig. Om det visas fel epostadress, kontakta ITS, 040-342727."
 
 **Lable**: Mobiltelefon. **Button**: Info. **Info on click**: "Ditt mobilnummer finns lagrat i Malmö stads centrala databas över alla anställda. Kontaktboken visar vilket nummer som är knutet till dig. Om det visas fel telefonnummer beställer du en ändring i IT-kompassen: http://marval.malmo.se/MSMSelfService/Itservice/telefoni-forandring.aspx. Om du behöver hjälp, kontakta ITS, 040-342727."
 
