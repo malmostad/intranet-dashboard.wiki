@@ -1,6 +1,6 @@
 Profile images in the dashboard can be accessed from other applications using the following URL format:
 
-`https://<server_address>/avatars/<username>/<format>.jpg`
+`https://webapps06.malmo.se/avatars/<username>/<format>.jpg`
 
 `username` must match the username in the employee directory, e.g. `jesbyl`.
 
