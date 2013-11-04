@@ -1,25 +1,39 @@
-
-# Introduction
+## Introduction
 * Server-to-server, https
 * Employee and group contacts
 
 * End-point configurable
 
-# Registration
+## Registration
 
-# Restrictions
+## Restrictions
 
-## Caching
+### Caching
 
-# Authenication
+## Authenication
 
 
-
-# Exception handling
-
+## Exception handling
 
 
 ## Queries
 
-GET /employees/:username
-GET /employees/:user_id
+~~~
+GET /api/v1/employees/search?term=jesbyl
+~~~
+
+~~~
+GET /api/v1/employees/:username
+~~~
+
+~~~
+GET /api/v1/employees/:id
+~~~
+
+~~~
+GET /api/v1/group_contacts/search?q=gr
+~~~
+
+~~~
+GET /api/v1/group_contacts/:id
+~~~
