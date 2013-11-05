@@ -173,7 +173,7 @@ HTTP/1.1 200 OK
 ```
 
 
-### Get a Single Contact
+### Get a Single Group Contact
 Get the record for a single contact by the unique `:id`.
 
 ```text
