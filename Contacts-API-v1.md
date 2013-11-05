@@ -16,7 +16,7 @@ You are responsible for caching requests in the consuming application. The cachi
 You must handle exceptions in the consuming application for responses. This includes both HTTP response codes as well as timeouts from the API server.
 
 A request for a contact that has been removed will return:
-```
+```text
 HTTP/1.1 404 Not Found
 ```
 ```json
@@ -26,7 +26,7 @@ HTTP/1.1 404 Not Found
 ```
 
 Authentication failures will return:
-```
+```text
 HTTP/1.1 401 Unauthorized
 ```
 ```json
@@ -48,7 +48,7 @@ All data is received as JSON.
 Case insensitive search for `first_name`, `last_name`, `first_name last_name` or `email`. `q` matches start of one of the fields.
 
 Example:
-```
+```text
 GET /api/v1/employees/search?q=jes
 ```
 
@@ -85,19 +85,19 @@ HTTP/1.1 200 OK
 ### Get a Single Employee
 Get the record for a single employee by the unique `:id` or the `:catalog_id` that is an unique identifier within the organization's systems.
 
-```
+```text
 GET /api/v1/employees/:id
 GET /api/v1/employees/:catalog_id
 ```
 
 Examples:
-```
+```text
 GET /api/v1/employees/111
 GET /api/v1/employees/jesbyl
 ```
 
 Response:
-```
+```text
 HTTP/1.1 200 OK
 ```
 ```json
@@ -150,12 +150,12 @@ To get a profile pictures for an employee, use the employee's `:catalog_id` as d
 Case insensitive search for `name`. The `q` value matches the start of one of the field.
 
 Example:
-```
+```text
 GET /api/v1/group_contacts/search?q=Individ-%20&%20familjeomsorgen
 ```
 
 Response:
-```
+```text
 HTTP/1.1 200 OK
 ```
 ```json
@@ -176,17 +176,17 @@ HTTP/1.1 200 OK
 ### Get a Single Contact
 Get the record for a single contact by the unique `:id`.
 
-```
+```text
 GET /api/v1/group_contacts/:id
 ```
 
 Example:
-```
+```text
 GET /api/v1/group_contacts/23
 ```
 
 Response:
-```
+```text
 HTTP/1.1 200 OK
 ```
 ```json
