@@ -38,7 +38,7 @@ HTTP/1.1 401 Unauthorized
 ## Resources
 All API access is over HTTPS and accessed from the base address:
 
-```
+```text
 GET https://webapps06.malmo.se/dashboard
 ```
 
