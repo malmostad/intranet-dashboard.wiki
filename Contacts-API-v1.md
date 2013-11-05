@@ -31,7 +31,7 @@ HTTP/1.1 401 Unauthorized
 ```
 ```json
 {
-  "message": "401 Unauthorized. Your app_token, app_secret or ip address is not correct"
+  "message": "401 Unauthorized. Your app_token, app_secret or ip address is not correct."
 }
 ```
 
@@ -44,7 +44,7 @@ GET https://webapps06.malmo.se/dashboard
 
 All data is received as JSON.
 
-### Search employees
+### Search Employees
 Case insensitive search for `first_name`, `last_name`, `first_name last_name` or `email`. `q` matches start of one of the fields.
 
 Example:
@@ -143,7 +143,7 @@ HTTP/1.1 200 OK
 
 
 ### Profile Pictures for Employees
-To get a profile pictures for an employee, use the employee's `:catalog_id` as documented in the [Avatar Service](Avatar-Service) API.
+To get a profile pictures for an employee, use the employee's `:catalog_id` as documented in the [Avatar Service API](Avatar-Service-API-v1).
 
 
 ### Search Group Contacts
