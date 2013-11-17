@@ -130,7 +130,7 @@ HTTP/1.1 200 OK
     "CSS3",
     "media queries",
     "HTML5",
-    "web full-stack management"
+    "full-stack web management"
   ],
   "languages": [
     "svenska",
