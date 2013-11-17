@@ -36,7 +36,7 @@ HTTP/1.1 401 Unauthorized
 ```
 
 ## HTTP Redirects
-The API might use HTTP redirection where appropriate. Clients should assume that any request may result in a redirection. Receiving an HTTP redirection is not an error and clients should follow that redirect.
+The API might use HTTP redirection. Clients should assume that any request may result in a redirection. Receiving an HTTP redirection is not an error and clients should follow that redirect.
 
 ## Resources
 All API access is over HTTPS and accessed from the base address:
