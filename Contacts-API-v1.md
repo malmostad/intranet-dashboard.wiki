@@ -53,7 +53,7 @@ GET /api/v1/employees/search?q=jes
 ```
 
 Response:
-```
+```text
 HTTP/1.1 200 OK
 ```
 ```json
