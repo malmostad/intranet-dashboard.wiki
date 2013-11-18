@@ -1,19 +1,18 @@
 ## Introduction
 
-The Contacts API is a read-only REST API to get contact information to employees and to group contacts in the City of Malmö. It is a server-to-server API is authenticated and is only accepting requests from registered applications. The information can only be used in applications goverened by the City of Malmö.
+The Contacts API v1 is a read-only REST API to get contact information to employees and to group contacts in the City of Malmö. It is an authenticated server-to-server API and is only accepting requests from registered applications. The information can only be used in applications governed by the City of Malmö.
 
 ## Registration
-Before you can use the API, you need to contact kominteamet@malmo.se to discuss the purpose of the usage of the data and the estimated traffic. Provide the IP-address for your test and production servers, the systems common name and the email address to the system manager ("systemförvaltaren").
+Before you can use the API, you need to contact kominteamet@malmo.se to discuss the purpose of the usage of the data and the estimated traffic. Provide the IP-address for your test and production servers, the systems common name and the email address to the system manager.
 
 ## Authentication
-You will get an `app_token` and an `app_secret` when you register the consuming application. Those parameters must be passed with each request. The consuming applications IP address, on the server's or a development machine, is also used along with the authentication parameters. Contact kominteamet@malmo.se if you need to change the IP address.
-
+You will get an `app_token` and an `app_secret` when you register a consuming application for a specific server or developing machine. Those parameters must be passed with each request.
 
 ## Caching
-You are responsible for caching requests in the consuming application. The caching policy depends on the traffic the application will create and the need for fresh data. Please contact kominteamet@malmo.se to discuss a appropriate policy.
+You are responsible for caching requests in the consuming application. The caching policy depends on the amount of traffic the application will create and the need for fresh data. Please contact kominteamet@malmo.se to discuss an appropriate policy.
 
 ## Exception Handling
-You must handle exceptions in the consuming application for responses. This includes both HTTP response codes as well as timeouts from the API server.
+You must handle exceptions in the consuming application for responses. This includes both HTTP response codes and timeouts from the API server.
 
 A request for a contact that has been removed will return:
 ```text
