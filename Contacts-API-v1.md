@@ -50,7 +50,7 @@ All data is received as JSON.
 ### Search Employees
 Case insensitive search for `first_name`, `last_name`, `first_name last_name` or `email`. `q` matches start of one of the fields.
 
-Example:
+Example request:
 ```text
 GET /api/v1/employees/search?q=jes
 ```
@@ -93,7 +93,7 @@ GET /api/v1/employees/:id
 GET /api/v1/employees/:catalog_id
 ```
 
-Examples:
+Example requests:
 ```text
 GET /api/v1/employees/111
 GET /api/v1/employees/jesbyl
@@ -152,7 +152,7 @@ To get a profile pictures for an employee, use the employee's `:catalog_id` as d
 ### Search Group Contacts
 Case insensitive search for `name`. The `q` value matches the start of one of the field.
 
-Example:
+Example request:
 ```text
 GET /api/v1/group_contacts/search?q=Individ-%20&%20familjeomsorgen
 ```
@@ -183,7 +183,7 @@ Get the record for a single contact by the unique `:id`.
 GET /api/v1/group_contacts/:id
 ```
 
-Example:
+Example request:
 ```text
 GET /api/v1/group_contacts/23
 ```
