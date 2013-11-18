@@ -221,7 +221,7 @@ HTTP/1.1 200 OK
 ## Pagination
 Search requests will return 25 items by default. You can control this with the `per_page` parameter. 100 items is the maximum. Use the 1-based `page` parameter to access more pages.
 
-This request will return items 51–100 matching for the given query:
+This request will return items 51–100 for the given query:
 ```text
 GET /api/v1/employees/search?q=sven&per_page=50&page=2
 ```
