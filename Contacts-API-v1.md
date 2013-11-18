@@ -222,6 +222,8 @@ HTTP/1.1 200 OK
 }
 ```
 
+The `geo_position` coordinates are given in the SWEREF991330 standard.
+
 ## Pagination
 Search requests will return 25 items by default. You can control this with the `per_page` parameter. 100 items is the maximum. Use the 1-based `page` parameter to access more pages.
 
