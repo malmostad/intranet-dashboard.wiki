@@ -38,14 +38,6 @@ HTTP/1.1 401 Unauthorized
 ## HTTP Redirects
 The API might use HTTP redirection. Clients should assume that any request may result in a redirection. Receiving an HTTP redirection is not an error and clients should follow that redirect.
 
-## Pagination
-Search requests will return 25 items by default. You can control this with the `per_page` parameter. 100 items is the maximum. Use the 1-based `page` parameter to access more pages.
-
-This request will return items 51–100 matching for the given query:
-```text
-GET /api/v1/employees/search?q=sven&per_page=50&page=2
-```
-
 ## Resources
 All API access is over HTTPS and accessed from the base address:
 
@@ -224,4 +216,12 @@ HTTP/1.1 200 OK
   "updated_at": "2013-11-05T13:59:56+01:00",
   "legacy_dn": "cn=Individ- & familjeomsorgen Roseng\u00e5rd, ou=Funktionskonton, ou=Organisation och funktion, ou=Sitevision, o=malmo"
 }
+```
+
+## Pagination
+Search requests will return 25 items by default. You can control this with the `per_page` parameter. 100 items is the maximum. Use the 1-based `page` parameter to access more pages.
+
+This request will return items 51–100 matching for the given query:
+```text
+GET /api/v1/employees/search?q=sven&per_page=50&page=2
 ```
