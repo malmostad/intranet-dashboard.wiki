@@ -41,7 +41,7 @@ The API might use HTTP redirection. Clients should assume that any request may r
 All API access is over HTTPS and accessed from the following base address:
 
 ```text
-GET https://webapps06.malmo.se/dashboard/api/v1
+GET https://webapps06.malmo.se/dashboard
 ```
 
 All data is received as JSON.
@@ -111,7 +111,7 @@ HTTP/1.1 200 OK
   "title": "Enhetschef",
   "email": "jesper.bylund@malmo.se",
   "phone": "040-342091",
-  "cell_phone": null,
+  "cell_phone": "",
   "company": "102 Stadskontoret",
   "department": "Kommunikationsavdelningen",
   "address": "August Palms plats 1",
@@ -145,11 +145,11 @@ HTTP/1.1 200 OK
 
 
 ### Profile Pictures for Employees
-To get a profile pictures for an employee, use the employee's `:catalog_id` as documented in the [Avatar Service API](Avatar-Service-API-v1).
+To get profile pictures for an employee, use the employee's `:catalog_id` as documented in the [Avatar Service API](Avatar-Service-API-v1).
 
 
 ### Search Group Contacts
-Case insensitive search for `name`. The `q` value matches the start of one of the field.
+Case insensitive search where the value for the `q` parameter is matching the start of the `name` field.
 
 Example request:
 ```text
