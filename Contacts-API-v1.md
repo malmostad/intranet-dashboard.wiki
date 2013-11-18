@@ -41,13 +41,13 @@ The API might use HTTP redirection. Clients should assume that any request may r
 All API access is over HTTPS and accessed from the following base address:
 
 ```text
-GET https://webapps06.malmo.se/dashboard
+GET https://webapps06.malmo.se/dashboard/api/v1
 ```
 
 All data is received as JSON.
 
 ### Search Employees
-Case insensitive search for `first_name`, `last_name`, `first_name last_name` or `email`. `q` matches start of one of the fields.
+Case insensitive search where the value for the `q` parameter is matching the start of one of the following fields: `first_name`, `last_name`, `first_name last_name` (combined) or `email`.
 
 Example request:
 ```text
