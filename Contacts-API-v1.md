@@ -47,7 +47,7 @@ GET https://webapps06.malmo.se/dashboard
 All data is received as JSON.
 
 ### Search Employees
-Case insensitive search where the value for the `q` parameter is matching the start of one of the following fields: `first_name`, `last_name`, `first_name last_name` (combined) or `email`.
+Case insensitive search where the value of the `q` parameter is matching the start of one of the following fields: `first_name`, `last_name`, `first_name last_name` (combined) or `email`.
 
 Example request:
 ```text
@@ -149,7 +149,7 @@ To get profile pictures for an employee, use the employee's `:catalog_id` as doc
 
 
 ### Search Group Contacts
-Case insensitive search where the value for the `q` parameter is matching the start of the `name` field.
+Case insensitive search where the value of the `q` parameter is matching the start of the `name` field.
 
 Example request:
 ```text
@@ -176,7 +176,7 @@ HTTP/1.1 200 OK
 
 
 ### Get a Single Group Contact
-Get the record for a single contact by the unique `:id`.
+Get the record for a single contact by the unique `:id` you get from the group contact search.
 
 ```text
 GET /api/v1/group_contacts/:id
@@ -221,7 +221,7 @@ HTTP/1.1 200 OK
 }
 ```
 
-The `geo_position` coordinates are given in the SWEREF991330 standard.
+The `geo_position` coordinates are using the SWEREF991330 standard.
 
 ## Pagination
 Search requests will return 25 items by default. You can control this with the `per_page` parameter. 100 items is the maximum. Use the 1-based `page` parameter to access more pages.
