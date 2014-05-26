@@ -1,1 +1,1 @@
-Access the wiki pages under the [Pages](wiki/_pages) tab above.
+Select a wiki page in the Pages menu.
