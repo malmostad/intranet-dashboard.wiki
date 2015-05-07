@@ -125,7 +125,7 @@ HTTP/1.1 200 OK
   "roles": ["Stadskontoret", "IT", "Kommunikationsarbete", "Chef", "IT Malmö stad"],
   "skills": ["responsiv design", "webb", "webbutveckling", "malmo.se", "Intranät", "Komin", "CSS", "CSS3", "media queries", "HTML5", "applikationer", "externwebb", "medborgarservice", "Digitala staden", "Digitala arbetsplatsen", "Digitala infrastrukturen"],
   "languages": ["engelska"],
-  "contact_card": "http://www.local.malmo.se:3031/users/jesbyl",
+  "contact_card": "https://webapps06.malmo.se/dashboard/users/jesbyl",
   "avatars": {
     "xlarge": "//webapps06.malmo.se/avatars/jesbyl/xlarge.jpg",
     "large": "//webapps06.malmo.se/avatars/jesbyl/large.jpg",
