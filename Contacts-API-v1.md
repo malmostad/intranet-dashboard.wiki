@@ -111,35 +111,33 @@ HTTP/1.1 200 OK
   "title": "Enhetschef",
   "email": "jesper.bylund@malmo.se",
   "phone": "040-342091",
-  "cell_phone": "",
+  "cell_phone": null,
   "company": "102 Stadskontoret",
-  "department": "Kommunikationsavdelningen",
-  "address": "August Palms plats 1",
-  "room": "6069",
-  "roles": [
-    "Stadskontoret",
-    "Kommunikationsarbete"
-  ],
-  "skills": [
-    "responsiv design",
-    "webb",
-    "webbutveckling",
-    "malmo.se",
-    "v\u00e5rt malm\u00f6",
-    "personalavin",
-    "Intran\u00e4t",
-    "Komin",
-    "CSS3",
-    "media queries",
-    "HTML5",
-    "full-stack web management"
-  ],
-  "languages": [
-    "svenska",
-    "engelska"
-  ],
-  "created_at": "2012-05-02T11:44:16+02:00",
-  "updated_at": "2013-10-30T10:47:36+01:00"
+  "department": null,
+  "room": "2413",
+  "address": "Krangatan 4",
+  "zip_code": "211 24",
+  "postal_town": "Malmö",
+  "geo_position_x": 119890,
+  "geo_position_y": 6165766,
+  "created_at": "2012-05-02T11:44:16.000+02:00",
+  "updated_at": "2015-04-22T09:59:55.000+02:00",
+  "roles": ["Stadskontoret", "IT", "Kommunikationsarbete", "Chef", "IT Malmö stad"],
+  "skills": ["responsiv design", "webb", "webbutveckling", "malmo.se", "Intranät", "Komin", "CSS", "CSS3", "media queries", "HTML5", "applikationer", "externwebb", "medborgarservice", "Digitala staden", "Digitala arbetsplatsen", "Digitala infrastrukturen"],
+  "languages": ["engelska"],
+  "contact_card": "http://www.local.malmo.se:3031/users/jesbyl",
+  "avatars": {
+    "xlarge": "//webapps06.malmo.se/avatars/jesbyl/xlarge.jpg",
+    "large": "//webapps06.malmo.se/avatars/jesbyl/large.jpg",
+    "large_quadrat": "//webapps06.malmo.se/avatars/jesbyl/large_quadrat.jpg",
+    "medium": "//webapps06.malmo.se/avatars/jesbyl/medium.jpg",
+    "medium_quadrat": "//webapps06.malmo.se/avatars/jesbyl/medium_quadrat.jpg",
+    "small": "//webapps06.malmo.se/avatars/jesbyl/small.jpg",
+    "small_quadrat": "//webapps06.malmo.se/avatars/jesbyl/small_quadrat.jpg",
+    "thumb_quadrat": "//webapps06.malmo.se/avatars/jesbyl/thumb_quadrat.jpg",
+    "tiny_quadrat": "//webapps06.malmo.se/avatars/jesbyl/tiny_quadrat.jpg",
+    "mini_quadrat": "//webapps06.malmo.se/avatars/jesbyl/mini_quadrat.jpg"
+  }
 }
 ```
 
