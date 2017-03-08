@@ -24,4 +24,8 @@ The formats above are expressed with ImageMagick notation. Some of the formats h
 It’s allowed to scale down the images in HTML code if you need an intermediate size and for RWD rescaling. Do not scale up.
 
 Example of an avatar URL:
-`https://profilbilder.malmo.se/svesen/small_quadrat.jpg`
+`https://profilbilder.malmo.se/magiva/small_quadrat.jpg`
+
+## HTTP Redirects
+The API might use HTTP redirection. Clients should assume that any request may result in a redirection. Receiving an HTTP redirection is not an error and clients should follow that redirect.
+
