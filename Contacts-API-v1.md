@@ -41,7 +41,7 @@ The API might use HTTP redirection. Clients should assume that any request may r
 All API access is over HTTPS and accessed from the following base address:
 
 ```text
-GET https://webapps06.malmo.se/dashboard
+GET https://minsida.malmo.se/
 ```
 
 All data is received as JSON.
@@ -61,7 +61,7 @@ HTTP/1.1 200 OK
 ```json
 [
   {
-    "catalog_id": "jesbyl",
+    "catalog_id": "magiva",
     "id": 111,
     "first_name": "Jesper",
     "last_name": "Bylund",
@@ -95,7 +95,7 @@ GET /api/v1/employees/:catalog_id
 Example requests:
 ```text
 GET /api/v1/employees/111
-GET /api/v1/employees/jesbyl
+GET /api/v1/employees/magiva
 ```
 
 Response:
@@ -104,7 +104,7 @@ HTTP/1.1 200 OK
 ```
 ```json
 {
-  "catalog_id": "jesbyl",
+  "catalog_id": "magiva",
   "id": 111,
   "first_name": "Jesper",
   "last_name": "Bylund",
@@ -125,18 +125,18 @@ HTTP/1.1 200 OK
   "roles": ["Stadskontoret", "IT", "Kommunikationsarbete", "Chef", "IT Malmö stad"],
   "skills": ["responsiv design", "webb", "webbutveckling", "malmo.se", "Intranät", "Komin", "CSS", "CSS3", "media queries", "HTML5", "applikationer", "externwebb", "medborgarservice", "Digitala staden", "Digitala arbetsplatsen", "Digitala infrastrukturen"],
   "languages": ["engelska"],
-  "contact_card": "https://webapps06.malmo.se/dashboard/users/jesbyl",
+  "contact_card": "https://minsida.malmo.se/users/magiva",
   "avatars": {
-    "xlarge": "//webapps06.malmo.se/avatars/jesbyl/xlarge.jpg",
-    "large": "//webapps06.malmo.se/avatars/jesbyl/large.jpg",
-    "large_quadrat": "//webapps06.malmo.se/avatars/jesbyl/large_quadrat.jpg",
-    "medium": "//webapps06.malmo.se/avatars/jesbyl/medium.jpg",
-    "medium_quadrat": "//webapps06.malmo.se/avatars/jesbyl/medium_quadrat.jpg",
-    "small": "//webapps06.malmo.se/avatars/jesbyl/small.jpg",
-    "small_quadrat": "//webapps06.malmo.se/avatars/jesbyl/small_quadrat.jpg",
-    "thumb_quadrat": "//webapps06.malmo.se/avatars/jesbyl/thumb_quadrat.jpg",
-    "tiny_quadrat": "//webapps06.malmo.se/avatars/jesbyl/tiny_quadrat.jpg",
-    "mini_quadrat": "//webapps06.malmo.se/avatars/jesbyl/mini_quadrat.jpg"
+    "xlarge": "//profilbilder.malmo.se/magiva/xlarge.jpg",
+    "large": "//profilbilder.malmo.se/magiva/large.jpg",
+    "large_quadrat": "//profilbilder.malmo.se/magiva/large_quadrat.jpg",
+    "medium": "//profilbilder.malmo.se/magiva/medium.jpg",
+    "medium_quadrat": "//profilbilder.malmo.se/magiva/medium_quadrat.jpg",
+    "small": "//profilbilder.malmo.se/magiva/small.jpg",
+    "small_quadrat": "//profilbilder.malmo.se/magiva/small_quadrat.jpg",
+    "thumb_quadrat": "//profilbilder.malmo.se/magiva/thumb_quadrat.jpg",
+    "tiny_quadrat": "//profilbilder.malmo.se/magiva/tiny_quadrat.jpg",
+    "mini_quadrat": "//profilbilder.malmo.se/magiva/mini_quadrat.jpg"
   }
 }
 ```
